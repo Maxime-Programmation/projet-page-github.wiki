@@ -1,0 +1,129 @@
+= Le tennis de table (ping-pong) =
+
+''Sport de raquette né dans les salons britanniques et devenu discipline olympique, le tennis de table est à la fois un loisir accessible à tous et un sport d'une grande complexité technique.''
+
+== 1. Des salons britanniques aux JO : histoire et évolution ==
+
+=== Les origines ===
+
+Le tennis de table est né en Angleterre à la fin du XIXe siècle. C'était à l'origine un jeu de société pratiqué après le dîner par la haute bourgeoisie : on jouait sur une table de salle à manger, le filet était une rangée de livres, les raquettes étaient des couvercles de boîtes ou des livres, et la balle pouvait être un bouchon de champagne.
+
+Le jeu s'est ensuite commercialisé sous le nom de « Ping-Pong », une onomatopée imitant le bruit de la balle qui rebondit sur la table et sur la raquette. Vers 1900, l'arrivée de la balle en celluloïd, plus légère et plus rebondissante, a donné au jeu sa vitesse.
+
+=== L'évolution du matériel ===
+
+Le matériel a énormément changé depuis les débuts :
+
+* '''Les raquettes''' : du bois brut, parfois recouvert de liège ou de parchemin, on est passé aux raquettes modernes en bois, parfois renforcées de fibres de carbone, recouvertes de revêtements en caoutchouc et en mousse.
+* '''Les revêtements''' : l'apparition du caoutchouc à picots, puis de la mousse (années 1950), a transformé le jeu en permettant de donner beaucoup plus d'effets à la balle.
+* '''La balle''' : après le celluloïd, la balle est aujourd'hui en plastique, avec un diamètre de 40 mm (depuis 2000).
+* '''La table''' : elle mesure 2,74 m de long, 1,525 m de large et 76 cm de haut, avec un filet de 15,25 cm.
+
+=== L'internationalisation ===
+
+Le sport s'est organisé au niveau mondial dans les années 1920 :
+
+* '''1926''' : création de la Fédération Internationale de Tennis de Table (''ITTF'') et premiers championnats du monde.
+* '''1988''' : le tennis de table entre au programme des '''Jeux Olympiques''' (Séoul).
+
+== 2. Les règles du jeu et l'aspect technique ==
+
+=== L'aspect technique : les effets ===
+
+Au tennis de table, il existe une notion centrale que les autres sports de raquette n'ont pas à ce point : '''les effets'''. Trois effets différents sont produits selon la façon dont la raquette touche la balle :
+
+* '''Le topspin (« effet avant »)''' est produit lorsque la raquette frotte la balle par le dessus. C'est un effet utilisé pour l'attaque : il fait accélérer la balle lorsqu'elle touche la table.
+* '''Le backspin (« effet arrière »)''' est produit lorsque la raquette frotte la balle par le dessous. C'est un effet utilisé pour la défense : il fait ralentir la balle, voire la fait revenir en arrière, lorsqu'elle touche la table.
+* '''L'effet latéral''' est produit lorsque la raquette frotte la balle par un des côtés (droit ou gauche). Il fait dévier la balle vers la droite ou vers la gauche après son rebond, selon le côté par lequel la raquette a touché la balle.
+
+=== Les revêtements ===
+
+Il existe plusieurs types de revêtements (plaques) qui permettent de jouer plus ou moins facilement avec ces effets :
+
+{| class="wikitable"
+! Revêtement !! Caractéristiques !! Style de jeu habituel
+|-
+| '''Backside''' || Lisse et adhérent, picots tournés vers l'intérieur. Permet de produire tout type d'effet. || Attaquant
+|-
+| '''Anti-top''' || Lisse et peu adhérent. Réduit la vitesse de la balle et neutralise les effets adverses. || Défensif
+|-
+| '''Soft''' || Picots tournés vers l'extérieur. Facilite le contrôle de la balle tout en permettant des effets backspin plus puissants que la moyenne. || Hybride, joueurs maîtrisant moins les effets
+|-
+| '''Picots''' || Picots tournés vers l'extérieur. Permet d'inverser l'effet de la balle. || Défensif
+|}
+
+=== La vitesse et les réflexes ===
+
+Le tennis de table est aussi un sport basé sur les '''automatismes''' et les '''réflexes'''. En moyenne, la balle se déplace à environ 30 km/h sur une table de 2,74 m, soit une traversée de table en 0,33 s. Lors des échanges rapides (smashs, contre-attaques), la balle peut aller bien plus vite et le temps de réaction se réduit fortement : le joueur doit anticiper la trajectoire et l'effet de la balle avant même qu'elle ait touché la table. Cela demande une grande condition physique et une concentration maximale.
+
+=== Les règles de base ===
+
+==== 1. Le déroulement d'un match et le score ====
+
+L'objectif est simple : renvoyer la balle de manière à ce que l'adversaire ne puisse pas la retourner correctement sur votre demi-table.
+
+* '''Les sets (manches)''' : une manche se gagne en '''11 points''' (l'ancienne règle des 21 points a été abandonnée en 2001).
+* '''La règle de l'écart''' : il faut obligatoirement '''2 points d'avance''' pour remporter la manche. À 10-10, le jeu se poursuit jusqu'à ce qu'un joueur mène de deux points (12-10, 15-13, etc.).
+* '''La victoire''' : un match se joue généralement au « meilleur des 5 manches » (le premier à remporter 3 manches gagne), ou au meilleur des 7 manches en haute compétition.
+* '''Changement de côté''' : les joueurs changent de côté de table à la fin de chaque manche. Lors de la manche décisive (ex. 5e set), ils changent dès qu'un joueur atteint 5 points.
+
+==== 2. Les règles du service (l'engagement) ====
+
+Le service est le coup le plus réglementé au tennis de table, pour éviter que le serveur ne prenne un avantage déloyal.
+
+''Image à ajouter : joueur en train d'engager (balle posée à plat sur la paume ouverte).''
+<!-- Exemple : [[File:service.jpg|thumb|Position de départ du service]] -->
+
+* '''Position de départ''' : la balle doit reposer librement sur la paume de la main ouverte et bien à plat (pas de doigts repliés). Elle doit être visible par l'adversaire et au-dessus du niveau de la table.
+* '''Le lancer''' : la balle doit être lancée presque verticalement vers le haut, sur au moins 16 cm, sans lui donner d'effet avec la main.
+* '''La frappe''' : le joueur doit frapper la balle pendant sa phase descendante.
+* '''Les rebonds''' : la balle doit faire un rebond dans le camp du serveur, passer au-dessus du filet, puis faire un rebond dans le camp adverse.
+* '''Le « let » (service à remettre)''' : si la balle touche le filet mais retombe correctement dans le camp adverse, le service est à rejouer. Il n'y a aucune limite au nombre de lets consécutifs.
+* '''Alternance''' : chaque joueur sert 2 fois de suite, puis c'est au tour de l'adversaire. En cas d'égalité à 10-10, l'alternance se fait à chaque point.
+* '''Particularité du double''' : le service s'effectue obligatoirement en diagonale, de la demi-table droite du serveur vers la demi-table droite du relanceur. Les coéquipiers doivent frapper la balle chacun à leur tour (alternance stricte).
+
+==== 3. Les règles de l'échange et les fautes ====
+
+Pendant l'échange, voici les actions qui font perdre le point directement :
+
+* '''La volée est interdite''' : il faut impérativement laisser la balle rebondir une fois dans son camp avant de la frapper.
+* '''Toucher la table avec la main libre''' : si la main qui ne tient pas la raquette touche la surface de jeu, le point est perdu.
+* '''Déplacer la table''' : si un joueur fait bouger la table avec son corps pendant le point, il perd l'échange.
+* '''Double touche''' : frapper intentionnellement la balle deux fois de suite avec la raquette.
+* '''Balle sortie''' : la balle franchit la ligne de fond ou les côtés sans toucher la table adverse.
+
+'''Ce qui est autorisé (et souvent confondu) :'''
+
+* Passer la raquette d'une main à l'autre en plein jeu.
+* Frapper la balle à côté du filet (et non au-dessus), tant qu'elle atterrit sur la table adverse.
+* Si la balle touche l'arête supérieure (le dessus du bord) de la table, elle est valide. Si elle touche la tranche verticale (le côté de la table), c'est une faute.
+
+== 3. Un phénomène mondial et culturel ==
+
+=== La domination asiatique ===
+
+La '''Chine''' domine le tennis de table mondial depuis des décennies. Le sport y est considéré comme un sport national : il est pratiqué par des millions de personnes, enseigné très tôt, et soutenu par un système de détection et d'entraînement très structuré. Les premiers titres mondiaux chinois datent de la fin des années 1950, et depuis, la Chine remporte la grande majorité des titres mondiaux et olympiques. D'autres pays asiatiques comme le '''Japon''' et la '''Corée du Sud''' sont également parmi les meilleures nations.
+
+=== La diplomatie du ping-pong ===
+
+En '''avril 1971''', lors des championnats du monde au Japon (Nagoya), l'équipe américaine de tennis de table est invitée à se rendre en Chine. Ce geste inattendu, connu sous le nom de '''« diplomatie du ping-pong »''', marque le début du dégel entre les États-Unis et la Chine, alors sans relations officielles depuis plus de vingt ans. Il prépare la visite du président américain Richard Nixon à Pékin en '''1972'''. Un simple sport a ainsi contribué à l'histoire diplomatique du XXe siècle.
+
+=== L'essor en Europe et en France ===
+
+En Europe, le tennis de table est très populaire, notamment en Allemagne, en Suède (qui a dominé le sport dans les années 1980-1990) et en France. En France, la discipline est portée aujourd'hui par une génération de jeunes champions, notamment les frères '''Alexis et Félix Lebrun'''. Félix Lebrun, très jeune, est monté sur le podium olympique en simple aux JO de Paris 2024, ce qui a contribué à populariser le sport auprès du grand public et des jeunes. Les clubs, la Fédération Française de Tennis de Table (FFTT) et les tables de ping-pong en accès libre dans les villes, les écoles et les parcs en font un sport facile à découvrir.
+
+== Conclusion ==
+
+=== Synthèse ===
+
+Né comme un jeu de salon, le tennis de table est devenu un sport universel : accessible à tous comme loisir (une table, deux raquettes, une balle suffisent), mais d'une complexité absolue au niveau professionnel, où les effets, les revêtements, la vitesse et les réflexes font toute la différence. Son histoire, de l'Angleterre victorienne à la diplomatie internationale, montre aussi qu'un sport peut dépasser le simple cadre de la compétition.
+
+=== Ouverture ===
+
+L'avenir du tennis de table passe en partie par la technologie : '''l'intelligence artificielle''' pourrait aider à l'arbitrage (détection des services irréguliers, des balles sur l'arête) et à l'entraînement (robots lanceurs de balles, analyse vidéo des trajectoires et des effets). Le développement de ''l'e-sport'' et des jeux de simulation pose aussi la question suivante : comment faire évoluer ce sport tout en préservant ce qui fait sa richesse, la sensation du jeu et la relation entre les deux joueurs ?
+
+== Sources ==
+
+* [https://tennis2table.com tennis2table.com]
+* [https://www.sportselitejeunes.fr/actualites/tout-savoir-sur-les-regles-du-tennis-de-table Sports Elite Jeunes, « Tout savoir sur les règles du tennis de table »]
+* [https://www.fftt.com/ Fédération Française de Tennis de Table (FFTT), règlement officiel]
